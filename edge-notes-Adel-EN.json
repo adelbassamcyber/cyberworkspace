@@ -1,0 +1,174 @@
+{
+  "format": "cyberworkspace-edge-notes",
+  "version": 1,
+  "project": "cyber-workspace",
+  "build": "UAT-c16a00.R7",
+  "exported": "2026-12-23T13:06:00.000Z",
+  "notes": [
+    {
+      "id": "fdaf66f7-009f-5de6-80b7-d0a0412d4c01",
+      "flow": "FL-01",
+      "step": "FL-01.S04",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "I opened the submission card and started filling it in, then left it by mistake. When I came back, everything I had written was gone. It does not save.",
+      "expected": "It should save what I wrote as a draft, or warn me before I leave.",
+      "revision": 1,
+      "updated": "2026-12-23T13:06:00.000Z"
+    },
+    {
+      "id": "fd086054-f781-5686-930e-ae3c3fd9b2b6",
+      "flow": "FL-01",
+      "step": "FL-01.S04",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "I submitted the task and then used «سحب التسليم» (withdraw submission). The card came back empty, with nothing of what I had submitted.",
+      "expected": "The card should come back with what I submitted, so that I can edit it and submit again.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:59.000Z"
+    },
+    {
+      "id": "c8c6c138-0d41-556b-b7d3-5c59d04b03d5",
+      "flow": "FL-01",
+      "step": "FL-01.S04",
+      "kind": "note",
+      "author": "Adel",
+      "body": "I want to know whether the things I submitted are saved for the admin, and whether they stay saved after I withdraw the submission.",
+      "expected": "Please explain what is saved and who can see it.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:58.000Z"
+    },
+    {
+      "id": "0c3d357c-0618-58fc-9cc7-c80ca21b5cf7",
+      "flow": "FL-01",
+      "step": "FL-01.S03",
+      "kind": "note",
+      "author": "Adel",
+      "body": "I have two tasks with the same work and small differences, and I work on them at the same time. I cannot run both together: starting one stops the other.",
+      "expected": "I should be able to run both tasks together when they are the same work.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:57.000Z"
+    },
+    {
+      "id": "0f2b7948-f026-5fd4-86ff-da4c1a3016d3",
+      "flow": "FL-03",
+      "step": "FL-03.S03",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "I checked out by mistake, and I cannot check in again.",
+      "expected": "There should be a way to check back in after a mistaken check-out.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:56.000Z"
+    },
+    {
+      "id": "83af6dd0-395c-5821-a44e-49de9170346d",
+      "flow": "FL-03",
+      "step": "FL-03.S01",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "I took a two-hour leave, and when I came back I could not check in.",
+      "expected": "I should be able to check in when I return from a leave.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:55.000Z"
+    },
+    {
+      "id": "6fee906e-6e5a-50f6-ac66-438880d37c48",
+      "flow": "FL-03",
+      "step": "FL-03.S03",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "When I check out, the running tasks do not stop. They keep running.",
+      "expected": "Running tasks should stop when I check out.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:54.000Z"
+    },
+    {
+      "id": "fa45b5dd-3844-5097-9beb-28f30ec89bd1",
+      "flow": "FL-06",
+      "step": "FL-06.S01",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "There is an extra task that I need to do, but I cannot add it when I already have tasks. A message says that I cannot add tasks because my week is full.",
+      "expected": "I should be able to add a necessary task even when the week is full.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:53.000Z"
+    },
+    {
+      "id": "0643b835-95ff-56f0-9c41-1dc4d748cf8d",
+      "flow": "FL-05",
+      "step": "FL-05.S01",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "I deferred a task to the next day and the admin approved it. Then I cancelled the request, and the whole task card disappeared and became cancelled. I do not know whether this is normal or wrong.",
+      "expected": "Please explain whether cancelling removes only the deferral or the whole task.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:52.000Z"
+    },
+    {
+      "id": "d13ecb98-7ec7-51ba-b2f2-a079d63df52e",
+      "flow": "XF-07",
+      "step": "XF-07.S02",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "After the task became cancelled, I objected about the points counted for it, and the admin approved the objection.",
+      "expected": "Please explain whether a cancelled task is allowed to earn points.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:51.000Z"
+    },
+    {
+      "id": "91c30705-9d35-580e-b9f7-cdae16a45ea9",
+      "flow": "XF-03",
+      "step": "XF-03.S01",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "A help request does not appear to the colleague until the admin approves it. We tried it: I sent a request, the admin account approved and assigned it, and only then did my colleague see that I was asking for help.",
+      "expected": "The request should reach the colleague directly, without admin approval.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:50.000Z"
+    },
+    {
+      "id": "012523e8-6796-5705-8f32-273b7182f48e",
+      "flow": "XF-03",
+      "step": "XF-03.S03",
+      "kind": "edge",
+      "author": "Adel",
+      "body": "My colleague accepted the help request, we finished everything, and I rated the help as good. Nothing changed on the timeline: it did not show a help request and the colour did not change.",
+      "expected": "The timeline should change to help or information sharing, for me and for my colleague.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:49.000Z"
+    },
+    {
+      "id": "e06fa914-b436-5388-90c2-0990272f3895",
+      "flow": "XF-03",
+      "step": "XF-03.S01",
+      "kind": "note",
+      "author": "Adel",
+      "body": "My suggestion: when I ask a colleague for help on a task, that colleague should accept or reject the request, instead of the admin.",
+      "expected": "The colleague should see accept and reject buttons on the help request.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:48.000Z"
+    },
+    {
+      "id": "a1741ea5-67c3-553d-a9bc-3d9104c5a4d4",
+      "flow": "FL-03",
+      "step": "FL-03.S02",
+      "kind": "note",
+      "author": "Adel",
+      "body": "The timeline is not clear. It needs an explanation, and the hours and numbers on it need to be checked.",
+      "expected": "Explain the timeline on the page, and check its hours and numbers.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:47.000Z"
+    },
+    {
+      "id": "1cde3919-2e7b-55e3-a801-e62aee72a262",
+      "flow": "XF-14",
+      "step": "",
+      "kind": "note",
+      "author": "Adel",
+      "body": "There are only public chats and project chats. If I have a problem that only one engineer should know about, there is no private chat.",
+      "expected": "There should be private chats between employees.",
+      "revision": 1,
+      "updated": "2026-12-23T13:05:46.000Z"
+    }
+  ]
+}

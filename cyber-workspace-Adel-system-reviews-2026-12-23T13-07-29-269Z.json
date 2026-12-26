@@ -1,0 +1,2447 @@
+{
+  "format": "cyberworkspace-flow-reviews",
+  "version": 1,
+  "exportedAt": "2026-12-23T13:07:29.269Z",
+  "scope": {
+    "type": "system"
+  },
+  "reviewer": "Adel",
+  "reviews": [
+    {
+      "key": "FL-01/FL-01-AP3",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:35:02.210Z"
+    },
+    {
+      "key": "XF-07/S02/SC-ACH",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:05:58.834Z"
+    },
+    {
+      "key": "XF-01/S05/SC-DELEGATIONS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-15). Please say that the section appears only for people who have approvals or received a delegation.",
+      "updatedAt": "2026-12-23T11:54:20.285Z"
+    },
+    {
+      "key": "XF-10/S04/SC-SOP",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. Suggestion: notify the writer on publishing. It is not mentioned here.",
+      "updatedAt": "2026-12-23T12:11:59.448Z"
+    },
+    {
+      "key": "FL-05/S01/SC-WORKSPACE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:32:47.545Z"
+    },
+    {
+      "key": "FL-02/BR-04",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Viewing is settled: a team lead sees all projects. Editing other teams' projects is undecided (Q-01, CF-07). My opinion: limit it to the lead's own team.",
+      "updatedAt": "2026-12-23T11:27:59.458Z"
+    },
+    {
+      "key": "FL-09/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:44:41.698Z"
+    },
+    {
+      "key": "XF-12",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:04.081Z"
+    },
+    {
+      "key": "XF-04/S02",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. The step is written for the project lead only, but the direct manager or general manager may decide, depending on the type.",
+      "updatedAt": "2026-12-23T12:02:16.236Z"
+    },
+    {
+      "key": "FL-02/BR-02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:26:25.430Z"
+    },
+    {
+      "key": "FL-04/S03/SC-HRPEOPLE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:31:14.395Z"
+    },
+    {
+      "key": "FL-08/FL-08-AP1",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. It repeats XF-10-AP1, so one description there is enough.",
+      "updatedAt": "2026-12-23T11:43:00.263Z"
+    },
+    {
+      "key": "XF-13/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:30.691Z"
+    },
+    {
+      "key": "XF-10/S02/SC-SOPREVIEW",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:11:51.367Z"
+    },
+    {
+      "key": "FL-06/S02/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:36:21.615Z"
+    },
+    {
+      "key": "CF-02",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "the exercise should name the employee's team lead as approver, after Q-02 is tested.",
+      "updatedAt": "2026-12-23T12:18:25.712Z"
+    },
+    {
+      "key": "FL-05/FL-05-AP4",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. It is the same as XF-03-AP1, so one description is enough.",
+      "updatedAt": "2026-12-23T11:34:10.140Z"
+    },
+    {
+      "key": "FL-01/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:37.263Z"
+    },
+    {
+      "key": "XF-07/XF-07-AP2",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Cannot be tested (Q-11). Suggestion: set a time limit for answering an objection.",
+      "updatedAt": "2026-12-23T12:06:18.539Z"
+    },
+    {
+      "key": "FL-01/BR-06",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Holding a notification was seen on an earlier build, but its morning arrival was not (Q-04). Are there urgent notifications that should not wait?",
+      "updatedAt": "2026-12-23T10:00:36.901Z"
+    },
+    {
+      "key": "FL-01/S05/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:55.413Z"
+    },
+    {
+      "key": "FL-09",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Skill verification is clear. However, the title also says suggesting a skill, which has no step here and belongs to XF-11. Please change the title or refer to XF-11.",
+      "updatedAt": "2026-12-23T11:43:36.115Z"
+    },
+    {
+      "key": "XF-10/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. This flow and the manual give different places where the first reviewer finds the item.",
+      "updatedAt": "2026-12-23T12:10:52.631Z"
+    },
+    {
+      "key": "XF-13/XF-13-AP2",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:48.217Z"
+    },
+    {
+      "key": "XF-03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Code-derived and not tried (Q-12, Q-16). With «مش كثير» the request closes although the problem remains. I suggest returning it to the board.",
+      "updatedAt": "2026-12-23T11:58:10.293Z"
+    },
+    {
+      "key": "FL-10/S04/SC-ACCOUNT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:46:01.561Z"
+    },
+    {
+      "key": "XF-04/S01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. For a project lead the form says «بيقرر: قائد المشروع», but the request goes to their manager. Please show the real decision maker before sending.",
+      "updatedAt": "2026-12-23T12:01:56.526Z"
+    },
+    {
+      "key": "XF-08/BR-01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:08:14.587Z"
+    },
+    {
+      "key": "FL-05/S04/SC-HELPBOARD",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-16). The text does not say what happens to a request that nobody answers.",
+      "updatedAt": "2026-12-23T11:33:31.779Z"
+    },
+    {
+      "key": "FL-04/FL-04-AP3",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Cannot be tested without the general manager (Q-11). What does the escalated mark mean for the employee, and can they see it?",
+      "updatedAt": "2026-12-23T11:31:51.094Z"
+    },
+    {
+      "key": "FL-08/S01/SC-SOP",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:41:34.812Z"
+    },
+    {
+      "key": "XF-03/S01/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:58:31.331Z"
+    },
+    {
+      "key": "XF-09/S03/SC-REVIEWERLIST",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:09:27.750Z"
+    },
+    {
+      "key": "XF-05/S04",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:48.911Z"
+    },
+    {
+      "key": "XF-03/S03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. What happens if the owner never answers the confirmation question?",
+      "updatedAt": "2026-12-23T12:00:11.841Z"
+    },
+    {
+      "key": "FL-02/FL-02-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The logic is sound, but the form was not tested. «فاشل» returns the task at once, and the lead cannot see why. Is the lead notified?",
+      "updatedAt": "2026-12-23T11:26:06.742Z"
+    },
+    {
+      "key": "Q-13",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "Suggestion: start with the steps employees use most: submission and attendance.",
+      "updatedAt": "2026-12-23T12:18:01.015Z"
+    },
+    {
+      "key": "FL-04/S02/SC-HR",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:30:59.591Z"
+    },
+    {
+      "key": "XF-01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Code-derived and not tried (Q-12, Q-15). Proposed tasks, project requests and procedure reviews cannot be delegated, so they may stay blocked while the lead is on leave.",
+      "updatedAt": "2026-12-23T11:49:38.825Z"
+    },
+    {
+      "key": "XF-09/S01/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:08:56.812Z"
+    },
+    {
+      "key": "XF-05/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:34.707Z"
+    },
+    {
+      "key": "FL-02/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:28:04.143Z"
+    },
+    {
+      "key": "Q-06",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "Sending can be tested, but the final decision on «طلب معدات» cannot (Q-11).",
+      "updatedAt": "2026-12-23T12:22:46.838Z"
+    },
+    {
+      "key": "FL-01/S06/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:07.830Z"
+    },
+    {
+      "key": "XF-05/S04/SC-PROFILE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:51.596Z"
+    },
+    {
+      "key": "FL-03/BR-10",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The rule is clear but has not been seen (Q-05). Please also state when attendance counts as late.",
+      "updatedAt": "2026-12-23T11:30:12.996Z"
+    },
+    {
+      "key": "Q-18",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "Suggestion: repeat FL-04 and FL-05 first.",
+      "updatedAt": "2026-12-23T12:18:17.292Z"
+    },
+    {
+      "key": "XF-01/XF-01-AP1",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. Requiring the delegate's acceptance is good. A request that gets no answer is not described.",
+      "updatedAt": "2026-12-23T11:54:27.021Z"
+    },
+    {
+      "key": "FL-01/BR-09",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:00:44.648Z"
+    },
+    {
+      "key": "XF-04/XF-04-AP3",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Cannot be tested without the general manager (Q-11). Resubmission says none here, while the other two paths allow a new request.",
+      "updatedAt": "2026-12-23T12:02:52.964Z"
+    },
+    {
+      "key": "XF-13/S04",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:34.907Z"
+    },
+    {
+      "key": "CF-01",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "steps by type is the better design. Correct the BR-12 text in the portal.",
+      "updatedAt": "2026-12-23T12:24:39.821Z"
+    },
+    {
+      "key": "FL-04/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:32:00.100Z"
+    },
+    {
+      "key": "XF-02",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Code-derived and not tried (Q-12). Work that crosses midnight is not covered, because the end must be after the start.",
+      "updatedAt": "2026-12-23T11:55:39.617Z"
+    },
+    {
+      "key": "FL-05/FL-05-AP3",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Cannot be tested without the general manager (Q-11).",
+      "updatedAt": "2026-12-23T11:34:04.998Z"
+    },
+    {
+      "key": "XF-13",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:17.332Z"
+    },
+    {
+      "key": "FL-02/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:24:55.679Z"
+    },
+    {
+      "key": "FL-09/S02/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:44:12.291Z"
+    },
+    {
+      "key": "FL-03/S02/SC-DAY",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:29:16.254Z"
+    },
+    {
+      "key": "FL-08",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:41:25.309Z"
+    },
+    {
+      "key": "FL-01/BR-03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The rule does not cover every state: «متوقفة مؤقتاً», «تعلّم», «مؤجلة» and «ملغاة» are missing. Please add a full table of states and transitions.",
+      "updatedAt": "2026-12-23T10:00:32.764Z"
+    },
+    {
+      "key": "XF-02/XF-02-AP1",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. The button here is «اعتماد», but «موافقة» on the other screen. I suggest one word.",
+      "updatedAt": "2026-12-23T11:57:36.830Z"
+    },
+    {
+      "key": "XF-11/S03/SC-SKILLS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:27.114Z"
+    },
+    {
+      "key": "XF-02/S03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. Suggestion: show the rejection reason next to the status.",
+      "updatedAt": "2026-12-23T11:56:37.198Z"
+    },
+    {
+      "key": "XF-13/S03/SC-FEEDBACKINBOX",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:32.243Z"
+    },
+    {
+      "key": "XF-07/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. The limit (once, within 14 days) is stated at the top of the flow. Please repeat it in the step.",
+      "updatedAt": "2026-12-23T12:05:55.262Z"
+    },
+    {
+      "key": "FL-04/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:30:54.768Z"
+    },
+    {
+      "key": "XF-04/S03/SC-PROJREQUESTS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-12). The form shows only a role before sending. I suggest showing the name of the decision maker as well.",
+      "updatedAt": "2026-12-23T12:02:34.332Z"
+    },
+    {
+      "key": "XF-03/S02/SC-HELPBOARD",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-16). The text does not say what happens to a request that nobody answers.",
+      "updatedAt": "2026-12-23T11:59:59.796Z"
+    },
+    {
+      "key": "XF-12/S02/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:13.401Z"
+    },
+    {
+      "key": "FL-11/S02/SC-UTIL",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:47:22.173Z"
+    },
+    {
+      "key": "XF-13/S02/SC-FEEDBACKINBOX",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:27.979Z"
+    },
+    {
+      "key": "XF-12/S01/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:09.638Z"
+    },
+    {
+      "key": "FL-10/S03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Staying signed in was observed, but the two messages were not (Q-17). Please also confirm that the change is saved only once.",
+      "updatedAt": "2026-12-23T11:45:43.267Z"
+    },
+    {
+      "key": "FL-07/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:40:26.267Z"
+    },
+    {
+      "key": "FL-04",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The logic is clear and depends on the type. However, it was observed on an earlier build only, and the reason field is described in two ways.",
+      "updatedAt": "2026-12-23T11:30:33.906Z"
+    },
+    {
+      "key": "FL-05/S03/SC-WORKSPACE",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The description does not mention «لوحة المساعدة», although SC-HELPBOARD says it is a section of this page. Please add it.",
+      "updatedAt": "2026-12-23T11:33:12.943Z"
+    },
+    {
+      "key": "XF-01/S01/SC-DELEGATIONS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-15). Please say that the section appears only for people who have approvals or received a delegation.",
+      "updatedAt": "2026-12-23T11:49:57.879Z"
+    },
+    {
+      "key": "XF-08/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried in this context. The same action was observed in FL-01.S04.",
+      "updatedAt": "2026-12-23T12:06:59.318Z"
+    },
+    {
+      "key": "CF-03",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "the request goes to colleagues, as in the app. Correct the exercise text.\nBut when I run a test, it turns out that the request goes to the admin first.",
+      "updatedAt": "2026-12-23T12:20:34.190Z"
+    },
+    {
+      "key": "FL-01/S05/SC-REWORK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:03.708Z"
+    },
+    {
+      "key": "FL-05/S03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. This step repeats XF-03.S01, so a reference to it would be better.",
+      "updatedAt": "2026-12-23T11:33:05.925Z"
+    },
+    {
+      "key": "XF-09/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. A heading with a list under it is easy to miss. I suggest a visible button.",
+      "updatedAt": "2026-12-23T12:08:53.942Z"
+    },
+    {
+      "key": "XF-04/S01/SC-PROJREQUESTS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-12). The form shows only a role before sending. I suggest showing the name of the decision maker as well.",
+      "updatedAt": "2026-12-23T12:02:10.416Z"
+    },
+    {
+      "key": "FL-12/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:48:01.825Z"
+    },
+    {
+      "key": "Q-11",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "there is no general manager or department manager account. Suggestion: add one test account for these steps.",
+      "updatedAt": "2026-12-23T12:23:37.977Z"
+    },
+    {
+      "key": "FL-01/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:19.653Z"
+    },
+    {
+      "key": "FL-05/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:32:44.104Z"
+    },
+    {
+      "key": "XF-05/BR-09",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:04:17.773Z"
+    },
+    {
+      "key": "XF-14/S01/SC-CHAT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:16:10.754Z"
+    },
+    {
+      "key": "XF-04/XF-04-AP1",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. It is good that the text says an approval does not record overtime. The requester should see this too.",
+      "updatedAt": "2026-12-23T12:02:43.920Z"
+    },
+    {
+      "key": "FL-01/S03/SC-MISSIONS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:38.948Z"
+    },
+    {
+      "key": "FL-01/BR-02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:00:18.352Z"
+    },
+    {
+      "key": "XF-02/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:57:49.227Z"
+    },
+    {
+      "key": "FL-05",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "This flow mixes two processes: a lead decision (defer, cancel) and help from colleagues. Suggestion: keep only defer and cancel here, and leave help to XF-03 to avoid two descriptions of the same thing.",
+      "updatedAt": "2026-12-23T11:32:39.152Z"
+    },
+    {
+      "key": "XF-06/S01/SC-PROFILE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The description does not mention «طلب إلغاء» on an approved request. Please add it with its condition: before the first day.",
+      "updatedAt": "2026-12-23T12:05:02.759Z"
+    },
+    {
+      "key": "XF-04/S01/SC-PROJECT",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The description does not mention the requests section of the project page. Please add a reference to SC-PROJREQUESTS.",
+      "updatedAt": "2026-12-23T12:02:01.928Z"
+    },
+    {
+      "key": "XF-05/XF-05-AP3",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Cannot be tested without the general manager (Q-11). Can the employee see who the request is waiting for?",
+      "updatedAt": "2026-12-23T12:04:07.541Z"
+    },
+    {
+      "key": "FL-05/FL-05-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:33:56.376Z"
+    },
+    {
+      "key": "FL-08/S02/SC-SOPFORM",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image. Please add one that shows the required sections and the message for missing ones.",
+      "updatedAt": "2026-12-23T11:42:54.293Z"
+    },
+    {
+      "key": "FL-04/FL-04-AP2",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:31:41.866Z"
+    },
+    {
+      "key": "XF-05/S01/SC-PROFILE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:30.727Z"
+    },
+    {
+      "key": "XF-02/XF-02-AP2",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. This is a second path for the same decision with different words. Please align the buttons and messages.",
+      "updatedAt": "2026-12-23T11:57:41.947Z"
+    },
+    {
+      "key": "FL-06/FL-06-AP3",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Cannot be tested without the general manager (Q-11).",
+      "updatedAt": "2026-12-23T11:37:09.821Z"
+    },
+    {
+      "key": "XF-08/S02/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:07:02.416Z"
+    },
+    {
+      "key": "FL-01/S02/SC-PLANNING",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:22.647Z"
+    },
+    {
+      "key": "Q-04",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "It needs an action after 18:00 and a check of the bell at 08:00 on the next workday.",
+      "updatedAt": "2026-12-23T12:17:21.678Z"
+    },
+    {
+      "key": "FL-11/BR-04",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Viewing is settled: a team lead sees all projects. Editing other teams' projects is undecided (Q-01, CF-07). My opinion: limit it to the lead's own team.",
+      "updatedAt": "2026-12-23T11:47:30.342Z"
+    },
+    {
+      "key": "FL-01/FL-01-AP2",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Cannot be confirmed: no tester has the general manager role (Q-11).",
+      "updatedAt": "2026-12-23T09:59:28.692Z"
+    },
+    {
+      "key": "Q-08",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "By the text, departed people should not appear.",
+      "updatedAt": "2026-12-23T12:19:04.393Z"
+    },
+    {
+      "key": "XF-10/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:12:46.155Z"
+    },
+    {
+      "key": "XF-01/S03/SC-DELEGATIONS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-15). Please say that the section appears only for people who have approvals or received a delegation.",
+      "updatedAt": "2026-12-23T11:53:07.903Z"
+    },
+    {
+      "key": "FL-07",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:39:37.887Z"
+    },
+    {
+      "key": "XF-03/XF-03-AP1",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. The logic is sound: neither the helper nor the requester can decide.",
+      "updatedAt": "2026-12-23T12:00:54.968Z"
+    },
+    {
+      "key": "FL-11/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:47:20.549Z"
+    },
+    {
+      "key": "FL-06/S02/SC-PROJPENDING",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and «وافق» and «ارفض» have not been tried (Q-03). It is good that the text says submissions do not appear here.",
+      "updatedAt": "2026-12-23T11:36:27.577Z"
+    },
+    {
+      "key": "FL-01/S01/SC-PROJECTS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:12.959Z"
+    },
+    {
+      "key": "FL-06/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:37:45.055Z"
+    },
+    {
+      "key": "XF-04/XF-04-AP2",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. The place, «طلبات المشاريع» inside «مركز الموافقات», needs confirmation and an image.",
+      "updatedAt": "2026-12-23T12:02:49.788Z"
+    },
+    {
+      "key": "FL-06/BR-03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The rule does not cover every state: «متوقفة مؤقتاً», «تعلّم», «مؤجلة» and «ملغاة» are missing. Please add a full table of states and transitions.",
+      "updatedAt": "2026-12-23T11:37:37.687Z"
+    },
+    {
+      "key": "FL-06/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:36:18.806Z"
+    },
+    {
+      "key": "XF-01/S04",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. Recording «بالنيابة عن» is needed for accountability. Please check that the employee sees it too.",
+      "updatedAt": "2026-12-23T11:53:24.432Z"
+    },
+    {
+      "key": "XF-13/XF-13-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:46.656Z"
+    },
+    {
+      "key": "FL-02/S01/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The image shows a task that needs no review, so it does not fit this flow. Please add an image of a task that needs one.",
+      "updatedAt": "2026-12-23T11:25:01.395Z"
+    },
+    {
+      "key": "FL-09/FL-09-AP2",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Cannot be tested without the general manager (Q-11).",
+      "updatedAt": "2026-12-23T11:44:26.417Z"
+    },
+    {
+      "key": "FL-07/S02/SC-ACH",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:40:19.350Z"
+    },
+    {
+      "key": "XF-10/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. The preconditions require a different second reviewer. It would help to repeat this in the step itself.",
+      "updatedAt": "2026-12-23T12:11:07.231Z"
+    },
+    {
+      "key": "XF-11/XF-11-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:33.906Z"
+    },
+    {
+      "key": "FL-02/S02",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The result was saved by a direct command, not from the screen. The field also shows «الفحص» while the text says quality review. Please test the form and use one name.",
+      "updatedAt": "2026-12-23T11:25:13.155Z"
+    },
+    {
+      "key": "FL-12/BR-08",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:48:51.134Z"
+    },
+    {
+      "key": "XF-01/S01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. Please add the 90-day limit and the items that cannot be delegated.",
+      "updatedAt": "2026-12-23T11:49:53.181Z"
+    },
+    {
+      "key": "XF-14/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:16:08.928Z"
+    },
+    {
+      "key": "XF-03/S05/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:00:47.808Z"
+    },
+    {
+      "key": "CF-06",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "replace the text with a table that gives the place for each type.",
+      "updatedAt": "2026-12-23T12:25:05.681Z"
+    },
+    {
+      "key": "XF-13/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:22.848Z"
+    },
+    {
+      "key": "XF-10/XF-10-AP2",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:12:33.412Z"
+    },
+    {
+      "key": "Q-16",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "The help path needs two employees from different teams.",
+      "updatedAt": "2026-12-23T12:19:18.555Z"
+    },
+    {
+      "key": "FL-01/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:00:48.240Z"
+    },
+    {
+      "key": "FL-05/S01/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:32:52.102Z"
+    },
+    {
+      "key": "FL-11/S01/SC-ATTENTION",
+      "reviewer": "Adel",
+      "decision": "rejected",
+      "notes": "The description does not mention «إغلاق اليوم الآن», which is visible in the image and, by the manual, closes the day for everyone. Please add it with its effect and a clear warning.",
+      "updatedAt": "2026-12-23T11:47:14.866Z"
+    },
+    {
+      "key": "FL-04/S01/SC-HRFORM",
+      "reviewer": "Adel",
+      "decision": "rejected",
+      "notes": "The record contradicts itself. The description says the reason is optional for annual leave, sick leave and remote days, but the image caption says to send after writing the reason. Please correct the caption.",
+      "updatedAt": "2026-12-23T11:30:50.813Z"
+    },
+    {
+      "key": "XF-08/S02/SC-SUBMIT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:07:05.625Z"
+    },
+    {
+      "key": "FL-11",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The reading steps are clear. However, the page has «إغلاق اليوم الآن», which affects everyone and is not in the flow. Please describe it, who may use it, and whether it can be undone.",
+      "updatedAt": "2026-12-23T11:46:41.897Z"
+    },
+    {
+      "key": "FL-06",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:35:48.640Z"
+    },
+    {
+      "key": "FL-01/S03/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:41.080Z"
+    },
+    {
+      "key": "XF-09",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Code-derived and not tried (Q-12). It is important when a reviewer is absent. Notifying the old and the new reviewer is not mentioned here.",
+      "updatedAt": "2026-12-23T12:08:47.115Z"
+    },
+    {
+      "key": "FL-07/BR-05",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:40:41.992Z"
+    },
+    {
+      "key": "FL-02/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:25:27.198Z"
+    },
+    {
+      "key": "FL-10/BR-05",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:46:20.992Z"
+    },
+    {
+      "key": "XF-03/S01/SC-WORKSPACE",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The description does not mention «لوحة المساعدة», although SC-HELPBOARD says it is a section of this page. Please add it.",
+      "updatedAt": "2026-12-23T11:58:28.900Z"
+    },
+    {
+      "key": "XF-11/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:18.941Z"
+    },
+    {
+      "key": "FL-04/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "This step says the reason is optional for annual leave and remote days, but the manual tells the user to write one. Please use one wording.",
+      "updatedAt": "2026-12-23T11:30:40.256Z"
+    },
+    {
+      "key": "FL-12/BR-06",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Holding a notification was seen on an earlier build, but its morning arrival was not (Q-04). Are there urgent notifications that should not wait?",
+      "updatedAt": "2026-12-23T11:48:48.216Z"
+    },
+    {
+      "key": "FL-02/FL-02-AP2",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:26:10.740Z"
+    },
+    {
+      "key": "FL-01/S07/SC-DECIDE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:17.308Z"
+    },
+    {
+      "key": "XF-09/S02/SC-DECIDE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The description does not mention the list «مين بيعمله هلّق» or the «غيّر» button. Please add them.",
+      "updatedAt": "2026-12-23T12:09:17.776Z"
+    },
+    {
+      "key": "XF-11",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Testers cannot complete it, and the decision maker is not settled (Q-10, Q-11). I suggest an owner for each category.",
+      "updatedAt": "2026-12-23T12:13:05.054Z"
+    },
+    {
+      "key": "XF-10/S03/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The «مراجعة إجراء» item is not visible in the image, and the manual and the flow disagree about whether a reviewer sees it here. It needs confirmation and an image.",
+      "updatedAt": "2026-12-23T12:11:13.671Z"
+    },
+    {
+      "key": "FL-01/S08",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The state change was observed, but the arrival of a held notification at 08:00 was not (Q-04). Please verify it before this step is approved.",
+      "updatedAt": "2026-12-23T09:58:48.436Z"
+    },
+    {
+      "key": "FL-10/S01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The refusal was observed, but the text was not (Q-17). Using the same message for a wrong email and a wrong password is good for security.",
+      "updatedAt": "2026-12-23T11:45:26.282Z"
+    },
+    {
+      "key": "Q-09",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "publish one procedure through XF-10 first, then test the search.",
+      "updatedAt": "2026-12-23T12:23:10.632Z"
+    },
+    {
+      "key": "XF-10",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "the manual says each reviewer finds the procedure in «مركز الموافقات», but this flow says it does not appear there for the reviewer role. Please confirm which is right.",
+      "updatedAt": "2026-12-23T12:10:29.016Z"
+    },
+    {
+      "key": "FL-01/S01/SC-PROJECT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:15.083Z"
+    },
+    {
+      "key": "XF-08/S03/SC-PROJECT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The description does not mention «مراجعة …» or the «مراجعتك» form. Please add an image of the form.",
+      "updatedAt": "2026-12-23T12:07:16.603Z"
+    },
+    {
+      "key": "FL-12/S03/SC-SETTINGS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:48:40.014Z"
+    },
+    {
+      "key": "FL-10",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The logic is sound, but the texts for a wrong password and a lost connection were never seen (Q-17). A forgotten password is not described here either.",
+      "updatedAt": "2026-12-23T11:45:16.370Z"
+    },
+    {
+      "key": "FL-06/FL-06-AP1",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The tab was observed, but a decision from it was never tried (Q-03). Please test it with Tester07.",
+      "updatedAt": "2026-12-23T11:36:51.107Z"
+    },
+    {
+      "key": "XF-01/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:54:46.813Z"
+    },
+    {
+      "key": "XF-01/S04/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "An image taken while working on behalf of someone is needed, showing that the list holds only the owner's items.",
+      "updatedAt": "2026-12-23T11:53:51.674Z"
+    },
+    {
+      "key": "XF-11/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:40.398Z"
+    },
+    {
+      "key": "XF-08/S04/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:07:24.822Z"
+    },
+    {
+      "key": "FL-09/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:43:41.450Z"
+    },
+    {
+      "key": "Q-17",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "I will copy the exact text from the screen.",
+      "updatedAt": "2026-12-23T12:24:29.790Z"
+    },
+    {
+      "key": "XF-05/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:43.785Z"
+    },
+    {
+      "key": "XF-03/S03/SC-HELPBOARD",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-16). The text does not say what happens to a request that nobody answers.",
+      "updatedAt": "2026-12-23T12:00:19.695Z"
+    },
+    {
+      "key": "FL-01/S05/SC-DECIDE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:01.615Z"
+    },
+    {
+      "key": "XF-07/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. Requiring a reason before approval is a good control. Please confirm that the employee sees it.",
+      "updatedAt": "2026-12-23T12:05:40.992Z"
+    },
+    {
+      "key": "FL-04/S02/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:31:02.457Z"
+    },
+    {
+      "key": "FL-12/S02/SC-TEAMCALENDAR",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image of the month view. I suggest showing the holiday name, because shading alone looks the same as Friday and Saturday.",
+      "updatedAt": "2026-12-23T11:48:23.276Z"
+    },
+    {
+      "key": "XF-13/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:52.513Z"
+    },
+    {
+      "key": "Q-12",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "Suggestion: start with XF-01, XF-09 and XF-10, because a failure there blocks other people's work.",
+      "updatedAt": "2026-12-23T12:24:04.335Z"
+    },
+    {
+      "key": "FL-02/S03/SC-REWORK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:25:58.706Z"
+    },
+    {
+      "key": "Q-15",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "It needs Tester01 and Tester03 together.",
+      "updatedAt": "2026-12-23T12:18:11.203Z"
+    },
+    {
+      "key": "FL-01/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The flow is clear and was observed end to end. One alternative is missing: «سحب التسليم» is in the manual but has no step here. Please add it with its condition: it works only before the submission is opened for review.",
+      "updatedAt": "2026-12-23T09:55:54.980Z"
+    },
+    {
+      "key": "FL-02/S03/SC-DECIDE",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The image comes from a task with no required review, so it does not show the review result or the disabled «اعتماد» button. Please add an image from «بوابة خدمة العملاء».",
+      "updatedAt": "2026-12-23T11:25:52.483Z"
+    },
+    {
+      "key": "FL-01/S04/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:45.419Z"
+    },
+    {
+      "key": "XF-02/S03/SC-OVERTIME",
+      "reviewer": "Adel",
+      "decision": "rejected",
+      "notes": "The list of who sees this screen names only the employee and the team lead, but XF-02 says that Tester07 (an employee who leads a project) has a waiting overtime entry. Please add this role or explain why it is missing.",
+      "updatedAt": "2026-12-23T11:56:45.326Z"
+    },
+    {
+      "key": "FL-05/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:32:55.773Z"
+    },
+    {
+      "key": "XF-03/S02",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. What if a colleague accepts and then cannot help?",
+      "updatedAt": "2026-12-23T11:59:52.172Z"
+    },
+    {
+      "key": "XF-07/XF-07-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. The logic is clear: unticked items are refused with a reason, and the task is still approved.",
+      "updatedAt": "2026-12-23T12:06:13.498Z"
+    },
+    {
+      "key": "XF-01/S04/SC-DECIDE",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The description does not say how a decision «بالنيابة عن» appears. Please add an image taken while working on behalf of someone.",
+      "updatedAt": "2026-12-23T11:53:59.640Z"
+    },
+    {
+      "key": "FL-03/S01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Pending a workday test. There is no description for an employee who forgets to record attendance on time.",
+      "updatedAt": "2026-12-23T11:29:03.339Z"
+    },
+    {
+      "key": "FL-03/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:29:36.822Z"
+    },
+    {
+      "key": "XF-06/S02/SC-HRPEOPLE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:05:13.016Z"
+    },
+    {
+      "key": "XF-11/S01/SC-SKILLS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:14.894Z"
+    },
+    {
+      "key": "XF-01/S03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. The bar «شغّال عن …» matters, because it prevents decisions in the wrong name.",
+      "updatedAt": "2026-12-23T11:53:02.117Z"
+    },
+    {
+      "key": "FL-08/FL-08-AP2",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. It repeats XF-10-AP2. The 20 points for the writer are mentioned here but not there.",
+      "updatedAt": "2026-12-23T11:43:03.375Z"
+    },
+    {
+      "key": "FL-01/S06",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:05.708Z"
+    },
+    {
+      "key": "XF-10/S01/SC-SOPFORM",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "There is no image. Please add one that shows the required sections and the message for missing ones.",
+      "updatedAt": "2026-12-23T12:10:56.583Z"
+    },
+    {
+      "key": "XF-04/S02/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "«طلبات المشاريع» is neither in the screen description nor visible in the image. Please add it.",
+      "updatedAt": "2026-12-23T12:02:27.104Z"
+    },
+    {
+      "key": "CF-05",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "high priority. Correct the text now, so that nobody uploads a real document.",
+      "updatedAt": "2026-12-23T12:18:36.405Z"
+    },
+    {
+      "key": "FL-12/S02/SC-HRPEOPLE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:48:18.762Z"
+    },
+    {
+      "key": "FL-06/FL-06-AP2",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:37:02.496Z"
+    },
+    {
+      "key": "FL-07/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:39:43.311Z"
+    },
+    {
+      "key": "XF-02/S01/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:55:57.419Z"
+    },
+    {
+      "key": "XF-13/S01/SC-FEEDBACKBAR",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:24.499Z"
+    },
+    {
+      "key": "FL-04/FL-04-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:31:47.929Z"
+    },
+    {
+      "key": "FL-01/S04",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:43.389Z"
+    },
+    {
+      "key": "FL-08/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:42:44.307Z"
+    },
+    {
+      "key": "XF-09/XF-09-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. The logic is the same as FL-02-AP1.",
+      "updatedAt": "2026-12-23T12:09:37.171Z"
+    },
+    {
+      "key": "FL-04/BR-12",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:32:03.792Z"
+    },
+    {
+      "key": "FL-10/S02/SC-DENIED",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:45:38.020Z"
+    },
+    {
+      "key": "XF-02/S01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. How is work from 22:00 to 01:00 entered: once or twice?",
+      "updatedAt": "2026-12-23T11:55:51.891Z"
+    },
+    {
+      "key": "XF-04",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Code-derived and not tried (Q-12). An approval carries out nothing. Please show the next step after «موافق عليه» and who is responsible for it.",
+      "updatedAt": "2026-12-23T12:01:35.142Z"
+    },
+    {
+      "key": "XF-12/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:11.599Z"
+    },
+    {
+      "key": "FL-02/S02/SC-REVIEWERLIST",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:25:18.082Z"
+    },
+    {
+      "key": "XF-10/S01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. If the procedure appears to several reviewers, how do they know who is working on it?",
+      "updatedAt": "2026-12-23T12:10:39.524Z"
+    },
+    {
+      "key": "FL-10/S04/SC-SIGNIN",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image. The message «تم تسجيل خروجك.» is not in the screen description. Please add it.",
+      "updatedAt": "2026-12-23T11:46:10.580Z"
+    },
+    {
+      "key": "XF-09/S01/SC-DECIDE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The description does not mention «أعطِ … لحدا تاني», which is the subject of this step. Please add it, with an image of a submission that waits for a review.",
+      "updatedAt": "2026-12-23T12:09:08.592Z"
+    },
+    {
+      "key": "FL-06/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:35:56.027Z"
+    },
+    {
+      "key": "XF-08/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. Please say exactly where «المراجعين» is edited, because the screen description does not mention it.",
+      "updatedAt": "2026-12-23T12:06:51.303Z"
+    },
+    {
+      "key": "FL-03/S02",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Pending a test. «شو خلّصت؟» is required, but the image shows no asterisk on it.",
+      "updatedAt": "2026-12-23T11:29:13.417Z"
+    },
+    {
+      "key": "FL-09/FL-09-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:44:22.577Z"
+    },
+    {
+      "key": "FL-01/S07/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:14.337Z"
+    },
+    {
+      "key": "XF-10/XF-10-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:12:36.559Z"
+    },
+    {
+      "key": "FL-08/BR-09",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:43:17.129Z"
+    },
+    {
+      "key": "FL-01/BR-07",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:00:42.574Z"
+    },
+    {
+      "key": "FL-12/S01/SC-SETTINGS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:48:05.147Z"
+    },
+    {
+      "key": "FL-01/S08/SC-MISSIONS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:36.907Z"
+    },
+    {
+      "key": "XF-01/S05",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. Please confirm that the delegate is stopped at once, even with the page already open.",
+      "updatedAt": "2026-12-23T11:54:15.088Z"
+    },
+    {
+      "key": "FL-09/FL-09-AP3",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Management has not decided who approves new skills (Q-10). My opinion: name an owner for each category.",
+      "updatedAt": "2026-12-23T11:44:32.411Z"
+    },
+    {
+      "key": "FL-03/S01/SC-WORKSPACE",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "An image taken after recording attendance is needed, showing the button change to «تسجيل الانصراف» (Q-05).",
+      "updatedAt": "2026-12-23T11:29:08.783Z"
+    },
+    {
+      "key": "XF-08/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:08:27.756Z"
+    },
+    {
+      "key": "FL-02/BR-03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The rule does not cover every state: «متوقفة مؤقتاً», «تعلّم», «مؤجلة» and «ملغاة» are missing. Please add a full table of states and transitions.",
+      "updatedAt": "2026-12-23T11:27:53.703Z"
+    },
+    {
+      "key": "XF-08/XF-08-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. «قيد المراجعة» can appear before the required review has passed. This differs from the meaning of the status in the manual.",
+      "updatedAt": "2026-12-23T12:08:03.057Z"
+    },
+    {
+      "key": "XF-11/XF-11-AP2",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:35.552Z"
+    },
+    {
+      "key": "XF-06",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried (Q-12). The lead approved the leave, but nothing here says that the lead is told about the cancellation. There is also no path for ending a leave that has already started.",
+      "updatedAt": "2026-12-23T12:04:51.757Z"
+    },
+    {
+      "key": "FL-01/S04/SC-SUBMIT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:33:47.814Z"
+    },
+    {
+      "key": "FL-02/S02/SC-REVIEWFORM",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The image shows the type as «الفحص», while the texts call it quality review. Please use one name. «ناجح» is also already selected in the image, which could lead to a pass by mistake. I suggest starting with an empty value.",
+      "updatedAt": "2026-12-23T11:25:23.330Z"
+    },
+    {
+      "key": "FL-10/S04",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Code-derived. The question about unsaved changes before sign-out is important and must be tested.",
+      "updatedAt": "2026-12-23T11:45:57.361Z"
+    },
+    {
+      "key": "XF-08",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Code-derived and not tried (Q-12). One task can have two kinds of review, and both can lead to «قيد المراجعة». The screen should make the difference clear.",
+      "updatedAt": "2026-12-23T12:06:44.681Z"
+    },
+    {
+      "key": "FL-05/S02/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:32:59.191Z"
+    },
+    {
+      "key": "FL-07/S03/SC-REWARDS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The image shows four people with a score of 0, marked «تعادل», ranked 8 to 11, while «إنجازاتي» gives equal scores the same rank. Please state the rule for ties.",
+      "updatedAt": "2026-12-23T11:40:34.102Z"
+    },
+    {
+      "key": "XF-07/S03/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "This is the general manager's step, but the role is not listed among those who see the screen. It cannot be tested (Q-11).",
+      "updatedAt": "2026-12-23T12:06:07.538Z"
+    },
+    {
+      "key": "FL-02/BR-01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:26:19.710Z"
+    },
+    {
+      "key": "FL-05/FL-05-AP2",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. Cancelling also rejects the points that are waiting. Is the employee told this before sending the request?",
+      "updatedAt": "2026-12-23T11:34:00.505Z"
+    },
+    {
+      "key": "FL-02/S03/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:25:30.586Z"
+    },
+    {
+      "key": "XF-05/XF-05-AP2",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The approval was seen in FL-04-AP2. The rejection was not.",
+      "updatedAt": "2026-12-23T12:04:03.887Z"
+    },
+    {
+      "key": "Q-10",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "name an owner for each skill category, with the general manager as backup. The decision belongs to management.",
+      "updatedAt": "2026-12-23T12:23:23.056Z"
+    },
+    {
+      "key": "FL-03/S03/SC-WORKSPACE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:29:46.049Z"
+    },
+    {
+      "key": "XF-03/S05",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. Please say that the helper's lead normally decides, and mention the limit of three points per day.",
+      "updatedAt": "2026-12-23T12:00:44.451Z"
+    },
+    {
+      "key": "FL-10/BR-13",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The message was not seen (Q-17). From a new browser the owner must wait too, which weakens the promise that they are not blocked. Please say this in the main text.",
+      "updatedAt": "2026-12-23T11:46:26.019Z"
+    },
+    {
+      "key": "XF-12/S03/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:18.424Z"
+    },
+    {
+      "key": "XF-09/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. As described, no reason is asked for the transfer. I suggest recording one.",
+      "updatedAt": "2026-12-23T12:09:14.003Z"
+    },
+    {
+      "key": "Q-03",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "It needs Tester07 and an employee who proposes a task in «دليل العمل الداخلي»",
+      "updatedAt": "2026-12-23T12:21:59.941Z"
+    },
+    {
+      "key": "FL-05/S04",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. This step mentions only «نعم، شكراً!» and not the other answer, «مش كثير», which XF-03 describes.",
+      "updatedAt": "2026-12-23T11:33:23.488Z"
+    },
+    {
+      "key": "FL-11/BR-05",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:47:32.871Z"
+    },
+    {
+      "key": "FL-10/S01/SC-SIGNIN",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image of this screen, and the error texts were never seen (Q-17). Please add an image, and say what a user who forgot the password should do.",
+      "updatedAt": "2026-12-23T11:45:30.676Z"
+    },
+    {
+      "key": "FL-02/S01/SC-SUBMIT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:25:05.217Z"
+    },
+    {
+      "key": "FL-10/BR-04",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Viewing is settled: a team lead sees all projects. Editing other teams' projects is undecided (Q-01, CF-07). My opinion: limit it to the lead's own team.",
+      "updatedAt": "2026-12-23T11:46:18.684Z"
+    },
+    {
+      "key": "XF-09/S03/SC-REVIEWFORM",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The image shows the type as «الفحص», while the texts call it quality review. Please use one name. «ناجح» is also already selected in the image, which could lead to a pass by mistake. I suggest starting with an empty value.",
+      "updatedAt": "2026-12-23T12:09:31.932Z"
+    },
+    {
+      "key": "XF-07/S01/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:05:44.109Z"
+    },
+    {
+      "key": "XF-03/S04/SC-HELPBOARD",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-16). The text does not say what happens to a request that nobody answers.",
+      "updatedAt": "2026-12-23T12:00:40.115Z"
+    },
+    {
+      "key": "XF-04/S03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. After an approval the requester is not told what to do next. Please add the next step.",
+      "updatedAt": "2026-12-23T12:02:31.533Z"
+    },
+    {
+      "key": "XF-12/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:30.724Z"
+    },
+    {
+      "key": "FL-07/S01/SC-WORKSPACE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:39:47.666Z"
+    },
+    {
+      "key": "XF-05/S03/SC-HRPEOPLE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:45.289Z"
+    },
+    {
+      "key": "FL-01/S08/SC-BELL",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:44.310Z"
+    },
+    {
+      "key": "FL-12",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:47:49.249Z"
+    },
+    {
+      "key": "XF-07/S01/SC-DECIDE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "«بنود النقاط» is visible, but the field «ليش هذا البند غير معتمد؟» is neither described nor shown. Please add an image taken after unticking an item.",
+      "updatedAt": "2026-12-23T12:05:48.722Z"
+    },
+    {
+      "key": "FL-08/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:41:32.630Z"
+    },
+    {
+      "key": "XF-04/S02/SC-PROJREQUESTS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "There is no image, and it has not been tried (Q-12). The form shows only a role before sending. I suggest showing the name of the decision maker as well.",
+      "updatedAt": "2026-12-23T12:02:20.862Z"
+    },
+    {
+      "key": "XF-07",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Code-derived (Q-12). The objection ends with the general manager, so it cannot be completed (Q-11). There is also no time limit for the answer.",
+      "updatedAt": "2026-12-23T12:05:35.414Z"
+    },
+    {
+      "key": "FL-10/S03/SC-MISSIONS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The image does not show the two connection messages, which are the subject of this step (Q-17). Please add an image of them.",
+      "updatedAt": "2026-12-23T11:45:48.232Z"
+    },
+    {
+      "key": "XF-02/S02/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:56:10.694Z"
+    },
+    {
+      "key": "XF-05/S01/SC-HRFORM",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:32.527Z"
+    },
+    {
+      "key": "FL-05/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:34:51.729Z"
+    },
+    {
+      "key": "FL-12/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:48:11.951Z"
+    },
+    {
+      "key": "XF-11/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:11.830Z"
+    },
+    {
+      "key": "XF-06/XF-06-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. Suggestion: tell the team lead the result, because the lead plans work around the leave.",
+      "updatedAt": "2026-12-23T12:05:18.985Z"
+    },
+    {
+      "key": "XF-05",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not run in full (Q-12). Training is also described in FL-04. No tester can complete equipment or subscription requests (Q-11).",
+      "updatedAt": "2026-12-23T12:03:13.141Z"
+    },
+    {
+      "key": "XF-02/S02/SC-OVERTIME",
+      "reviewer": "Adel",
+      "decision": "rejected",
+      "notes": "The list of who sees this screen names only the employee and the team lead, but XF-02 says that Tester07 (an employee who leads a project) has a waiting overtime entry. Please add this role or explain why it is missing.",
+      "updatedAt": "2026-12-23T11:56:29.862Z"
+    },
+    {
+      "key": "Q-01",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "viewing is fine, but editing should be limited to the lead's own team. The decision belongs to management.",
+      "updatedAt": "2026-12-23T12:21:44.971Z"
+    },
+    {
+      "key": "FL-06/S01/SC-MISSIONS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The button «اقترح مهمة لنفسي» is described, but the proposal form has no image and no record. Please add them.",
+      "updatedAt": "2026-12-23T11:36:10.870Z"
+    },
+    {
+      "key": "XF-09/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. Please confirm that the item disappears for the previous reviewer.",
+      "updatedAt": "2026-12-23T12:09:23.568Z"
+    },
+    {
+      "key": "FL-01/S06/SC-SUBMIT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:09.882Z"
+    },
+    {
+      "key": "FL-02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:20:53.646Z"
+    },
+    {
+      "key": "FL-01/FL-01-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The decision maker is clear. There is no final rejection, and «طلب تعديل» is the documented alternative.",
+      "updatedAt": "2026-12-23T09:59:12.648Z"
+    },
+    {
+      "key": "XF-12/XF-12-AP1",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:22.106Z"
+    },
+    {
+      "key": "FL-05/S03/SC-TASK",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:33:16.917Z"
+    },
+    {
+      "key": "CF-07",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "state clearly that leads can view all projects. Editing follows the decision on Q-01.",
+      "updatedAt": "2026-12-23T12:25:12.522Z"
+    },
+    {
+      "key": "XF-10/S04",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:12:02.227Z"
+    },
+    {
+      "key": "Q-02",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "the employee's team lead approves.",
+      "updatedAt": "2026-12-23T12:17:09.405Z"
+    },
+    {
+      "key": "XF-13/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:26.601Z"
+    },
+    {
+      "key": "Q-14",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "Suggestion: the message should give the reason, for example that a deferral request is waiting.",
+      "updatedAt": "2026-12-23T12:19:11.893Z"
+    },
+    {
+      "key": "XF-09/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:09:42.960Z"
+    },
+    {
+      "key": "FL-07/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:40:15.325Z"
+    },
+    {
+      "key": "FL-04/S01/SC-PROFILE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:30:44.788Z"
+    },
+    {
+      "key": "XF-01/S03/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The image does not show the bar «شغّال عن …», which identifies this mode. Please add an image of it.",
+      "updatedAt": "2026-12-23T11:53:17.463Z"
+    },
+    {
+      "key": "XF-03/S04",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. The answer «مش كثير» ends the request without a solution, and the lead is not told.",
+      "updatedAt": "2026-12-23T12:00:37.337Z"
+    },
+    {
+      "key": "XF-03/S01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. A request that nobody answers is not described.",
+      "updatedAt": "2026-12-23T11:58:23.737Z"
+    },
+    {
+      "key": "XF-05/S02/SC-HR",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:37.017Z"
+    },
+    {
+      "key": "XF-05/XF-05-AP1",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "It is clear that the result depends on the type. Not seen in full on this build.",
+      "updatedAt": "2026-12-23T12:03:59.694Z"
+    },
+    {
+      "key": "XF-12/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:08.110Z"
+    },
+    {
+      "key": "XF-02/S02",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Not tried. The decision can be made in two places. Please confirm that deciding in one closes the other.",
+      "updatedAt": "2026-12-23T11:56:04.345Z"
+    },
+    {
+      "key": "FL-03/BR-08",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:30:07.796Z"
+    },
+    {
+      "key": "FL-10/S02",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Code-derived, although the message is visible in the image. Please confirm that no content appears even for a moment.",
+      "updatedAt": "2026-12-23T11:45:34.827Z"
+    },
+    {
+      "key": "XF-08/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. «بدها تعديل» returns the task, although the opinion is described as optional. Is this intended?",
+      "updatedAt": "2026-12-23T12:07:10.953Z"
+    },
+    {
+      "key": "FL-01/S07",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T08:34:12.700Z"
+    },
+    {
+      "key": "XF-08/S04",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. The lead must be able to tell a colleague's opinion from the required review before approving.",
+      "updatedAt": "2026-12-23T12:07:21.359Z"
+    },
+    {
+      "key": "FL-11/S01",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "Code-derived. The button «إغلاق اليوم الآن» is visible in the image but not described in the step.",
+      "updatedAt": "2026-12-23T11:46:50.625Z"
+    },
+    {
+      "key": "XF-12/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:14:15.650Z"
+    },
+    {
+      "key": "XF-10/S01/SC-SOP",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:10:43.018Z"
+    },
+    {
+      "key": "XF-05/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:03:28.565Z"
+    },
+    {
+      "key": "XF-07/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Cannot be tested without the general manager (Q-11). The stated status covers a rejection only. Please add the accepted status.",
+      "updatedAt": "2026-12-23T12:06:02.077Z"
+    },
+    {
+      "key": "FL-09/S01/SC-SKILLS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:44:03.960Z"
+    },
+    {
+      "key": "CF-08",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "fill in the fields first, then press «إضافة عطلة». Correct the exercise text.",
+      "updatedAt": "2026-12-23T12:25:22.204Z"
+    },
+    {
+      "key": "XF-08/S01/SC-PROJECT",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The description does not mention editing «المراجعين», which is the subject of this step. Please add its place and an image.",
+      "updatedAt": "2026-12-23T12:06:55.068Z"
+    },
+    {
+      "key": "FL-03/S03/SC-PROFILE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:29:54.874Z"
+    },
+    {
+      "key": "XF-07/BR-03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The rule does not cover every state: «متوقفة مؤقتاً», «تعلّم», «مؤجلة» and «ملغاة» are missing. Please add a full table of states and transitions.",
+      "updatedAt": "2026-12-23T12:06:28.911Z"
+    },
+    {
+      "key": "FL-01/BR-01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T10:00:14.470Z"
+    },
+    {
+      "key": "FL-09/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:44:08.704Z"
+    },
+    {
+      "key": "XF-11/S02/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:23.426Z"
+    },
+    {
+      "key": "XF-06/S01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. There is no described way to end a leave that has already started.",
+      "updatedAt": "2026-12-23T12:04:58.455Z"
+    },
+    {
+      "key": "FL-12/BR-05",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:48:44.790Z"
+    },
+    {
+      "key": "XF-08/BR-03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "The rule does not cover every state: «متوقفة مؤقتاً», «تعلّم», «مؤجلة» and «ملغاة» are missing. Please add a full table of states and transitions.",
+      "updatedAt": "2026-12-23T12:08:24.313Z"
+    },
+    {
+      "key": "FL-06/BR-05",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:37:41.332Z"
+    },
+    {
+      "key": "XF-14",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:16:01.502Z"
+    },
+    {
+      "key": "FL-01",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:20:56.666Z"
+    },
+    {
+      "key": "FL-05/S05",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. Please say that the decision belongs to the helper's lead and not to the requester's lead.",
+      "updatedAt": "2026-12-23T11:33:37.988Z"
+    },
+    {
+      "key": "Q-05",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "It needs a workday, Sunday to Thursday.\nبس الدوام الفعلي بالشركة من السبت للخميس",
+      "updatedAt": "2026-12-23T12:22:36.094Z"
+    },
+    {
+      "key": "FL-04/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:31:11.709Z"
+    },
+    {
+      "key": "CF-04",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "the project lead decides first, because they know the project's needs. Align the text after Q-03 is tested.",
+      "updatedAt": "2026-12-23T12:24:50.948Z"
+    },
+    {
+      "key": "XF-13/S04/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:15:36.373Z"
+    },
+    {
+      "key": "FL-01/S05",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Clear. The step does not say what happens when the task is returned a second time, or whether both notes stay visible.",
+      "updatedAt": "2026-12-23T09:57:50.240Z"
+    },
+    {
+      "key": "XF-05/BR-12",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:04:23.299Z"
+    },
+    {
+      "key": "FL-12/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:48:34.968Z"
+    },
+    {
+      "key": "FL-03",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "No part of this flow has been observed (Q-05). It also does not say what happens when an employee forgets to record departure, or who corrects the time.",
+      "updatedAt": "2026-12-23T11:28:48.683Z"
+    },
+    {
+      "key": "XF-06/S02",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Not tried. The status «ألغيته أنت» appears although HR approved the cancellation. I suggest clearer wording.",
+      "updatedAt": "2026-12-23T12:05:07.742Z"
+    },
+    {
+      "key": "FL-08/S02/SC-SOP",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:42:47.446Z"
+    },
+    {
+      "key": "XF-10/S03/SC-SOPREVIEW",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:11:44.389Z"
+    },
+    {
+      "key": "XF-08/S04/SC-DECIDE",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "Neither the text nor the image shows where the colleague's opinion appears. Please add it, and show how it differs from the required review.",
+      "updatedAt": "2026-12-23T12:07:53.943Z"
+    },
+    {
+      "key": "XF-11/S03",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:13:25.168Z"
+    },
+    {
+      "key": "Q-07",
+      "reviewer": "Adel",
+      "decision": "answered",
+      "notes": "the message should state the limit and when uploading is possible again.\n\nنسخ العرب",
+      "updatedAt": "2026-12-23T12:17:44.330Z"
+    },
+    {
+      "key": "FL-01/S01/SC-PLANNING",
+      "reviewer": "Adel",
+      "decision": "notes",
+      "notes": "The image caption calls the button «رفع», but the image shows a hand icon with no text, as FL-01.S01 says. Please correct the caption.",
+      "updatedAt": "2026-12-23T09:56:25.078Z"
+    },
+    {
+      "key": "XF-03/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:01:01.361Z"
+    },
+    {
+      "key": "XF-07/BR-11",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T12:06:31.535Z"
+    },
+    {
+      "key": "FL-05/S05/SC-APPROVALS",
+      "reviewer": "Adel",
+      "decision": "approved",
+      "notes": "",
+      "updatedAt": "2026-12-23T11:33:44.275Z"
+    }
+  ]
+}
